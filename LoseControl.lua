@@ -767,8 +767,18 @@ function LoseControl:COMBAT_LOG_EVENT_UNFILTERED(...)
 	self.interrupt = GetTime() + interruptDuration
 	local icon = select(3, GetSpellInfo(spellId))
 
-	if self.trackinterrupt and not frame.inarena and not InArena() then
-		self:DisplayIcon(frame, icon, GetTime(), interruptDuration)
+	if self.trackinterrupt then
+		if InArena() then
+			if frame.inarena then
+				self:DisplayIcon(frame, icon, GetTime(), interruptDuration)
+			else
+				self:DisplayIcon(frame, icon, GetTime(), interruptDuration)
+			end
+		else
+			if not frame.inarena then
+				self:DisplayIcon(frame, icon, GetTime(), interruptDuration)
+			end
+		end
 	end
 end
 
