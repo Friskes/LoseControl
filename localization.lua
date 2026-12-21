@@ -119,7 +119,7 @@ elseif locale == "frFR" then -- translated by Adirelle
 		[" (drag an icon to move)"] = " (déplacez un icône par glisser/traînez l'icône pour le)",
 		["Disable OmniCC/CooldownCount Support"] = "Désactiver OmniCC",
 		["Circle CD Animation"] = "Animation du Circle CD",
-		["Only for Blizzard anchor"] = "Seulent pour les ancres par défaut (Blizzard).",
+		["Only for Blizzard anchor"] = "Seulement pour les ancres par défaut (Blizzard).",
 		["Draw Edge"] = "Dessiner le bord",
 		["Only for square animation"] = "Seulement pour les animations carré",
 		["Disable Circle Animation"] = "Temps sans animation",
@@ -129,13 +129,13 @@ elseif locale == "frFR" then -- translated by Adirelle
 		["Track Interrupt"] = "Interruption",
 		["Interrupts are above all other categories."] = "Les interruptions sont au dessus des autres catégories.",
 		["Change Interrupt Prio"] = "Priorité",
-		["Change Interrupt Prio Tooltip"] = "Définit les interruptions au deeus de toutes les catégories\nlorsqu'elle est désactivée en dessous de toutes les catégories.",
+		["Change Interrupt Prio Tooltip"] = "Définit les interruptions au dessus de toutes les catégories\nlorsqu'elle est désactivée en dessous de toutes les catégories.",
 		["m"] = "m",
 		["h"] = "h",
 		["Tracking"] = "Surveillance",
 		["LoseControl reset."] = "Remettre à zéro.",
 		["Priorities"] = "Priorités",
-		["titleInfo"] = "|cffffffffAutheur: Friskes. v3.44|r",
+		["titleInfo"] = "|cffffffffAuteur: Friskes. v3.44|r",
 	}
 elseif locale == "koKR" then -- translated by zuximus
 	LOSECONTROL = {
